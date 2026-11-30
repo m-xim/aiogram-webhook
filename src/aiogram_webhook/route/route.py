@@ -54,9 +54,7 @@ class Route:
     @property
     def path(self) -> str:
         """
-        Get path template for route registration in a web framework.
-
-        This is not a full URL, only the path part, for example "/webhook/{bot_id}".
+        Path template for route registration in a web framework, for example "/webhook/{bot_id}".
         """
         return self._path_template.value
 
