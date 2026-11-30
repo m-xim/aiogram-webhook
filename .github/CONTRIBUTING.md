@@ -8,18 +8,19 @@ This guide covers everything you need to get started — from setting up the env
 ```bash
 git clone https://github.com/m-xim/aiogram-webhook.git
 cd aiogram-webhook
-uv sync --all-extras --upgrade
+just install
 ```
+
+Install [uv](https://docs.astral.sh/uv/) and [just](https://just.systems/) first.
+Run `just` to see the available commands.
 
 ## Before committing
 
-Run the full check suite before every commit:
+Apply automatic formatting and lint fixes, then run the full check suite before every commit:
 
 ```bash
-uv run ruff format
-uv run ruff check --fix
-uv run ty check
-uv run pytest
+just fix
+just check
 ```
 
 All checks must pass. PRs with failing CI will not be reviewed.
@@ -91,15 +92,15 @@ The docs live in `docs/` and are built with [Diplodoc]( https://diplodoc.com/) (
 ### Preview locally
 
 ```bash
-npm install
-npm run docs      # build + serve at http://localhost:8080
+just docs-install
+just docs         # build + serve at http://localhost:8080
 ```
 
 Or separately:
 
 ```bash
-npm run build     # outputs to docs-html/
-npm run web       # serve docs-html/ with http-server
+just docs-build   # outputs to docs-html/
+just web          # serve docs-html/ with http-server
 ```
 
 ### Structure
@@ -126,7 +127,7 @@ docs/
 
 1. Create a `.md` file under `docs/pages/<section>/`.
 2. Add an entry in `docs/toc.yaml` under the right section.
-3. Run `npm run docs` to verify rendering and navigation.
+3. Run `just docs` to verify rendering and navigation.
 
 ### YFM format
 
