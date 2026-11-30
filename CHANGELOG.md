@@ -2,6 +2,56 @@
 
 <!-- version list -->
 
+## v3.3.0 (2026-11-30)
+
+### Chores
+
+- **ci**: Bump actions/checkout from 6 to 7
+  ([`c91d923`](https://github.com/m-xim/aiogram-webhook/commit/c91d9236d4472601d2bfd28cb10ddad2f25aaafd))
+
+- **ci**: Bump astral-sh/setup-uv from 10.3.1 to 10.3.3
+  ([`3f0c863`](https://github.com/m-xim/aiogram-webhook/commit/3f0c8632c696eb5f569417788478d3e590d8ce4f))
+
+- **ci**: Bump astral-sh/setup-uv from 10.3.3 to 10.4.0
+  ([`16962cf`](https://github.com/m-xim/aiogram-webhook/commit/16962cf9867ac66a1089c34980221a503d7cce77))
+
+- **ci**: Bump astral-sh/setup-uv from 8.1.0 to 10.3.1
+  ([`85c52c3`](https://github.com/m-xim/aiogram-webhook/commit/85c52c3241b2a4dc4790d8affe8fe1048d7fdc2d))
+
+- **ci**: Bump codecov/codecov-action from 6 to 7
+  ([`ad8520e`](https://github.com/m-xim/aiogram-webhook/commit/ad8520e2afc24bd5678cc1e2fb7936304420f511))
+
+- **ci**: Bump python-semantic-release/publish-action
+  ([`1cd90d6`](https://github.com/m-xim/aiogram-webhook/commit/1cd90d6f4d05c4bd2467efd4ba36a6245bdacf26))
+
+- **ci**: Bump python-semantic-release/python-semantic-release
+  ([`a2a54d6`](https://github.com/m-xim/aiogram-webhook/commit/a2a54d6c282874cb2989d9242129d4cbeab96895))
+
+- **deps**: Update uv-build requirement from <0.13 to <0.14
+  ([`f28fe57`](https://github.com/m-xim/aiogram-webhook/commit/f28fe5756b2bba0bdad5bd882a15239260d3470d))
+
+- **docs**: Bump @diplodoc/cli from 5.63.1 to 5.63.3
+  ([`c3e0c83`](https://github.com/m-xim/aiogram-webhook/commit/c3e0c833adfbf58891aee4f137b5c3aba857a5dd))
+
+- **docs**: Bump @diplodoc/cli from 5.63.3 to 5.64.0
+  ([`9f6aedc`](https://github.com/m-xim/aiogram-webhook/commit/9f6aedcb534d5ba15cff6e471d5076409dcde278))
+
+- **docs**: Bump @diplodoc/cli from 5.64.0 to 5.71.2
+  ([`844878d`](https://github.com/m-xim/aiogram-webhook/commit/844878d37abdc7f55270c206d55bdfeec16900f2))
+
+- **docs**: Bump follow-redirects
+  ([`be1104b`](https://github.com/m-xim/aiogram-webhook/commit/be1104bfb3224cefaf82acc61dfe707564d9ad8a))
+
+- **docs**: Bump rimraf from 6.1.3 to 6.1.4
+  ([`c031aec`](https://github.com/m-xim/aiogram-webhook/commit/c031aec1d7d3cf5ab432f6ba27fb6f0d7677a293))
+
+- **docs**: Bump svgo
+  ([`4112bbe`](https://github.com/m-xim/aiogram-webhook/commit/4112bbe8a663f048b6d64866ca09881e2757cfc3))
+
+- **docs**: Bump the npm_and_yarn group across 1 directory with 4 updates
+  ([`9981cc2`](https://github.com/m-xim/aiogram-webhook/commit/9981cc29d63f824cd85b37dd594d58284ae9fda4))
+
+
 ## v3.2.0 (2026-10-07)
 
 ### Bug Fixes
