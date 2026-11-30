@@ -9,16 +9,10 @@ RouteParams: TypeAlias = Mapping[str, Any]
 
 class RouteParam(Protocol):
     async def build(self, target: Target, params: RouteParams) -> str:
-        """
-        Build raw path param value for an outgoing URL.
-
-        Route will encode this value for URL path.
-        """
+        """Build the raw path value. Route URL-encodes it."""
 
     async def parse(self, value: str, params: RouteParams) -> Any:
-        """
-        Parse incoming framework path param into a normalized route param value.
-        """
+        """Parse an incoming path value into its normalized form."""
 
 
 @dataclass(frozen=True, slots=True)

@@ -26,7 +26,7 @@ class QueryValue(ABC):
 @dataclass(frozen=True, slots=True)
 class Ref(QueryValue):
     """
-    Query value copied from route params.
+    Query value copied from a route param.
 
     Example:
         query={"bot_id": Ref("bot_id")}
@@ -43,11 +43,7 @@ class Ref(QueryValue):
 
 @dataclass(frozen=True, slots=True)
 class Const(QueryValue):
-    """
-    Static query value.
-
-    Usually created internally from str/int.
-    """
+    """Static query value. Usually created internally from str or int."""
 
     value: str
 
