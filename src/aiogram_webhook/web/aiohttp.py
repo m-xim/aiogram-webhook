@@ -1,3 +1,4 @@
+import json
 from collections.abc import Mapping
 from typing import Any
 
@@ -39,7 +40,9 @@ class AiohttpWebRequest(WebRequest[Request]):
         return None
 
     async def json(self) -> dict[str, Any]:
-        return await self._request.json()
+        # Telegram webhook payloads are UTF-8; do not trust the request charset
+        body = await self._request.read()
+        return json.loads(body.decode("utf-8"))
 
     @property
     def headers(self) -> Headers:
