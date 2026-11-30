@@ -20,6 +20,7 @@ This reference lists the public objects users normally import.
 | `Route` | Builds public webhook URLs and matches incoming requests. |
 | `BotIdParam` | Path parameter mapped to `Target.bot_id`. |
 | `BotTokenParam` | Path parameter mapped to `Target.bot_token`. |
+| `RouteParam` | Protocol for custom path parameters. |
 | `Const` | Explicit constant query value. |
 | `Ref` | Query value copied from a parsed route parameter. |
 

@@ -102,7 +102,7 @@ Route(
 
 | Concern | Where it lives |
 | --- | --- |
-| URL shape and matching | `Route` + param types (`BotIdParam`, `BotTokenParam`, …) |
+| URL shape and matching | `Route` + param types (`BotIdParam`, `BotTokenParam`, custom `RouteParam`) |
 | Request verification | `Security` on the engine constructor |
 | HTTP framework | `WebAdapter` — unchanged by a custom engine |
 | Handler code | aiogram `Dispatcher` — unchanged |
