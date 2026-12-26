@@ -16,6 +16,6 @@
   },
   "dependencies": {
     "@diplodoc/cli": "^5",
-    "rimraf": "^6.1.4"
+    "rimraf": "^6.1.6"
   }
 }
